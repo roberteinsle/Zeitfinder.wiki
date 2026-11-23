@@ -5,4 +5,5 @@
 - [Architecture](Architecture)
 - [Home](Home)
 - [Operations](Operations)
+- [SEO](SEO)
 - [Using Zeitfinder](Using-Zeitfinder)
