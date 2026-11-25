@@ -4,6 +4,7 @@
 - [Administration](Administration)
 - [Architecture](Architecture)
 - [Home](Home)
+- [Legal and Retention](Legal-and-Retention)
 - [Operations](Operations)
 - [SEO](SEO)
 - [Using Zeitfinder](Using-Zeitfinder)
